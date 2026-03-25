@@ -4,9 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="58c73cd4-2b48-4ada-9198-2f9b3add566e" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-    </list>
+    <list default="true" id="58c73cd4-2b48-4ada-9198-2f9b3add566e" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -113,7 +111,7 @@
       <workItem from="1774093502462" duration="3591000" />
       <workItem from="1774374621576" duration="466000" />
       <workItem from="1774427389637" duration="88000" />
-      <workItem from="1774427486730" duration="332000" />
+      <workItem from="1774427486730" duration="667000" />
     </task>
     <servers />
   </component>
