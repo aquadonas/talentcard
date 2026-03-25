@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "talentcards",
+  "version": "${version}",
+  "name": "Talent Cards",
+  "description": "A talent card system for Danny's AoT mod.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.dannysaot.talentcards.TalentCardsModInit"
+    ],
+    "client": [
+      "com.dannysaot.talentcards.client.TalentCardsClientInit"
+    ]
+  },
+  "mixins": [
+    "talentcards.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "fabric-api": "*",
+    "minecraft": "~1.21.1",
+    "java": ">=21"
+  }
+}
